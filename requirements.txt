@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+folium
+jinja2
+xgboost
+python-multipart
